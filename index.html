@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumaiya-Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body class="bg-black-50">
+    <!-- Navigation -->
+    <nav class="glass fixed w-full top-0 z-50 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-xl font-bold text-black"> 👋Hi I am  A.Sumaiya Tabassum</div>
+                <div class="hidden md:flex space-x-8" >
+                    <a href="#home" class="text-black hover:text-black-300  transition-all duration-300 font-medium">Home</a>
+                    <a href="#about" class="text-black hover:text-black-300 transition-all duration-300 font-medium">About</a>
+                    <a href="#goals" class="text-black hover:text-black-300 transition-all duration-300 font-medium">Goals</a>
+                    <a href="#contact" class="text-black hover:text-black-300 transition-all duration-300 font-medium">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-black">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="md:hidden hidden pb-4">
+                <a href="#home" class="block py-2 text-black hover:text-black-300">Home</a>
+                <a href="#about" class="block py-2 text-black hover:text-black-300">About</a>
+                <a href="#goals" class="block py-2 text-black hover:text-black-300">Goals</a>
+                <a href="#contact" class="block py-2 text-black hover:text-black-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center justify-center text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-pink-400 blob opacity-20 floating"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-400 blob opacity-20 floating" style="animation-delay: -2s;"></div>
+            <div class="absolute top-1/2 left-1/3 w-48 h-48 bg-teal-400 blob opacity-20 floating" style="animation-delay: -4s;"></div>
+        </div>
+        <div class="text-center px-4 relative z-10">
+            <div>
+                <!-- <span class="text-5xl">👩‍🎓</span> -->
+                 <!-- <img src="sumaiya.jpg" alt="sumaiya" class="w-40 h-40 bg-gradient-to-br from-pink-400 to-blue-500 blob mx-auto mb-8 flex items-center justify-center floating shadow-2xl"> -->
+            </div>
+            <h1 class="text-6xl md:text-7xl font-extrabold mb-6 text-black">A.Sumaiya Tabassum</h1>
+            <p class="text-2xl md:text-3xl mb-12 font-light">Computer Science Student</p>
+            <div class="space-x-6">
+                <a href="#about" class="bg-white text-pink-500 px-10 py-4 rounded-full font-bold text-lg hover:bg-pink-50 hover:scale-105 transition-all duration-300 shadow-xl">Learn About Me</a>
+                <a href="#contact" class="glass text-white px-10 py-4 rounded-full font-bold text-lg hover:scale-105 transition-all duration-300 shadow-xl">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-bold text-gradient mb-8">About Me</h2>
+            <div class="bg-gradient-to-br from-pink-50 to-blue-50 p-12 rounded-3xl shadow-2xl mb-16">
+                <p class="text-2xl text-gray-700 leading-relaxed mb-8">I'm a Computer Science student @t TAW College, passionate about technology and problem-solving. Currently learning modern web development and exploring various programming languages.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-gradient-to-r from-pink-400 to-red-500 text-white px-6 py-3 rounded-full font-bold">Problem Solver</span>
+                    <span class="bg-gradient-to-r from-blue-400 to-purple-500 text-white px-6 py-3 rounded-full font-bold">Quick Learner</span>
+                    <span class="bg-gradient-to-r from-teal-400 to-green-500 text-white px-6 py-3 rounded-full font-bold">Team Player</span>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-gradient-to-br from-white to-pink-50 p-8 rounded-3xl shadow-xl border border-pink-100">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">🎓 Education</h3>
+                    <div class="text-left">
+                        <h4 class="font-bold text-lg text-gray-800 mb-2"> B.Sc.Computer Science </h4>
+                        <p class="text-pink-600 mb-3 font-semibold">TAW College For Women </p>
+                        <p class="text-gray-600">2024 - 2027 </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-white to-blue-50 p-8 rounded-3xl shadow-xl border border-blue-100">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">💡 Interests</h3>
+                    <div class="text-left space-y-3">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-xl">🌐</span>
+                            <span class="text-gray-700">Web Development</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-xl">🤖</span>
+                            <span class="text-gray-700">Artificial Intelligence</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-xl">📅</span>
+                            <span class="text-gray-700">Microsoft Application</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-xl">🎞️</span>
+                            <span class="text-gray-700">Video Editing </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-white to-teal-50 p-8 rounded-3xl shadow-xl border border-teal-100">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">🏆 Activities</h3>
+                    <div class="text-left space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Coding Club Member</h4>
+                            <p class="text-teal-600 text-sm"> Present</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Hackathon Participant</h4>
+                            <p class="text-teal-600 text-sm">Spring 2024</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Study Group Leader</h4>
+                            <p class="text-teal-600 text-sm">present</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-20 bg-gradient-to-br from-pink-50 to-blue-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gradient mb-6">Skills & Learning</h2>
+                <p class="text-xl text-gray-700">Technologies I'm currently learning and working with</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-3xl text-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                    <div class="text-5xl mb-6 floating">🐍</div>
+                    <h3 class="font-bold text-xl text-gray-800 mb-3">Python</h3>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mb-4">
+                        <div class="bg-gradient-to-r from-blue-400 to-blue-600 h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                    <p class="text-gray-600">Intermediate</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl text-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                    <div class="text-5xl mb-6 floating" style="animation-delay: -1s;">📅</div>
+                    <h3 class="font-bold text-xl text-gray-800 mb-3">Microsoft Application</h3>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mb-4">
+                        <div class="bg-gradient-to-r from-orange-400 to-red-500 h-3 rounded-full" style="width: 100%"></div>
+                    </div>
+                    <p class="text-gray-600">Completed</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl text-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                    <div class="text-5xl mb-6 floating" style="animation-delay: -2s;">🌐</div>
+                    <h3 class="font-bold text-xl text-gray-800 mb-3">HTML/CSS</h3>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mb-4">
+                        <div class="bg-gradient-to-r from-green-400 to-teal-500 h-3 rounded-full" style="width: 80%"></div>
+                    </div>
+                    <p class="text-gray-600">Good</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl text-center shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                    <div class="text-5xl mb-6 floating" style="animation-delay: -3s;">💾</div>
+                    <h3 class="font-bold text-xl text-gray-800 mb-3">Git</h3>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mb-4">
+                        <div class="bg-gradient-to-r from-purple-400 to-pink-500 h-3 rounded-full" style="width: 50%"></div>
+                    </div>
+                    <p class="text-gray-600">Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section id="goals" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gradient mb-6">My Goals</h2>
+                <p class="text-xl text-gray-700">What I'm working towards and excited to achieve</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-gradient-to-br from-pink-50 to-red-50 p-10 rounded-3xl shadow-2xl">
+                    <div class="text-center mb-8">
+                        <div class="text-6xl mb-4 floating">🎯</div>
+                        <h3 class="text-3xl font-bold text-gray-800">Short-term Goals</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-pink-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Complete Data Structures Course</h4>
+                                <p class="text-gray-600">Master algorithms and data structures fundamentals</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-pink-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Build First Web Project</h4>
+                                <p class="text-gray-600">Create a personal website using HTML, CSS, and JavaScript</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-pink-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Join Study Groups</h4>
+                                <p class="text-gray-600">Collaborate with peers on coding challenges</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-10 rounded-3xl shadow-2xl">
+                    <div class="text-center mb-8">
+                        <div class="text-6xl mb-4 floating" style="animation-delay: -2s;">🚀</div>
+                        <h3 class="text-3xl font-bold text-gray-800">Long-term Vision</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-blue-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">★</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Software Engineering Internship</h4>
+                                <p class="text-gray-600">Gain real-world experience at a tech company</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-blue-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">★</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Full-Stack Development</h4>
+                                <p class="text-gray-600">Master both frontend and backend technologies</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-blue-400 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">★</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">Tech Leadership Role</h4>
+                                <p class="text-gray-600">Lead development teams and mentor other developers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-pink-50 to-blue-50 center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold text-gradient mb-6">Get In Touch</h2>
+                <p class="text-xl text-gray-700">I'm always interested in new opportunities and collaborations.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 ">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-8">Let's Connect</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-6 bg-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                            <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-red-500 rounded-full flex items-center justify-center">
+                                <span class="text-white text-2xl">📧</span>
+                            </div>
+                            <div>
+                                <div class="font-bold text-lg text-gray-800">Email</div>
+                                <div class="text-gray-600">sumaiya1805@outlook.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-6 bg-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                            <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center">
+                                <span class="text-white text-2xl">💼</span>
+                            </div>
+                            <div>
+                                <div class="font-bold text-lg text-gray-800">LinkedIn</div>
+                                <div class="text-gray-600">linkedin.com/in/sumaiya</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-6 bg-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                            <div class="w-16 h-16 bg-gradient-to-br from-teal-400 to-blue-500 rounded-full flex items-center justify-center">
+                                <span class="text-white text-2xl">🐙</span>
+                            </div>
+                            <div>
+                                <div class="font-bold text-lg text-gray-800">GitHub</div>
+                                <div class="text-gray-600">github.com/sumaiyatabassum725</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-800 to-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-lg font-medium">&copy; sumaiya Tabassum.</p>
+            <p class="text-gray-400 mt-2">Made with ❤️</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+                // Add active navigation highlighting
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-pink-300');
+                link.classList.add('text-white');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-pink-300');
+                }
+            });
+        });
+    </script>
+<script>
+(function(){function c(){var b=a.contentDocument||a.contentWindow.document;
+if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96e25a2b81dd1712',t:'MTc1NTAyNjY1OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');
+a.height=1;a.width=1;a.style.position='absolute';
+a.style.top=0;a.style.left=0;a.style.border='none';
+a.style.visibility='hidden';document.body.appendChild(a);
+if('loading'!==document.readyState)c();
+else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);
+else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);
+'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();
+</script>
+</body>
+</html>
